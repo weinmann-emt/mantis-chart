@@ -49,6 +49,7 @@ spec:
               docker-php-ext-install ldap
               mkdir /etc/ldap/
               echo "TLS_CACERT      /etc/ssl/certs/ca-certificates.crt" > /etc/ldap/ldap.conf
+			  a2enmod rewrite
               apache2-foreground
           ports:
             - name: http
