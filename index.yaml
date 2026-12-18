@@ -3,6 +3,16 @@ entries:
   mantis:
   - apiVersion: v2
     appVersion: 2.27.3
+    created: "2026-12-18T08:23:02.434246637Z"
+    description: A Helm chart for Kubernetes
+    digest: e52ca04e5f162714f05df1fbacb32c10db7868ce7033ec88ca7d42e88c1f9f20
+    name: mantis
+    type: application
+    urls:
+    - https://github.com/weinmann-emt/mantis-chart/releases/download/mantis-0.2.8/mantis-0.2.8.tgz
+    version: 0.2.8
+  - apiVersion: v2
+    appVersion: 2.27.3
     created: "2025-12-01T10:19:39.426434245Z"
     description: A Helm chart for Kubernetes
     digest: 5b1244d2e760b1e1e0e1045db78b308fd4f9770358b3ecabefb381320c10362c
@@ -71,4 +81,4 @@ entries:
     urls:
     - https://github.com/weinmann-emt/mantis-chart/releases/download/mantis-0.2.1/mantis-0.2.1.tgz
     version: 0.2.1
-generated: "2025-12-01T10:19:39.426465093Z"
+generated: "2026-12-18T08:23:02.434287042Z"
